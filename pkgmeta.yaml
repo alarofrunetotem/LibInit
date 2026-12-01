@@ -1,5 +1,6 @@
 package-as: LibInit
 enable-nolib-creation: no
+enable-toc-creation: yes
 
 externals:
   LibInit/Ace3/AceBucket-3.0:
