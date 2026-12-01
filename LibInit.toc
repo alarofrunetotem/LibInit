@@ -1,4 +1,4 @@
-## Interface: 120105, 120107
+## Interface: 120107
 ## Interface-Forever: 16001
 ## Interface-Camelot: 16001
 ## Interface-Mists: 50504
